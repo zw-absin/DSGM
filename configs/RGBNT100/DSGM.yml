@@ -1,0 +1,44 @@
+MODEL:
+  TRANSFORMER_TYPE: 'ViT-B-16'          # Type of transformer backbone
+  STRIDE_SIZE: [16, 16]                 # Stride size for ViT or CLIP patch embedding
+  DIRECT: 0                             # Whether to use directly contact features loss supervision
+  PREFIX: False                         # Whether to use modal prefixes in dataloader processing
+  TEXT_PROMPT: 0                        # Number of learnable text prompts in InverseNet
+  INVERSE: False                        # Whether to use the InverseNet in IMFE
+  DA: False                             # Whether to use deformable aggregation
+  DA_SHARE: True                        # Whether to share offsets across modalities
+  OFF_FAC: 21.0                         # Offset factor to control offset magnitude
+
+INPUT:
+  SIZE_TRAIN: [128, 256]                # Image size during training (height, width)
+  SIZE_TEST: [128, 256]                 # Image size during testing (height, width)
+  PROB: 0.5                             # Probability for random horizontal flip
+  RE_PROB: 0.5                          # Probability for random erasing
+  PADDING: 10                           # Padding size for random cropping
+
+DATALOADER:
+  SAMPLER: 'softmax_triplet'            # Sampler type for data loading
+  NUM_INSTANCE: 16                      # Number of instances per batch
+  NUM_WORKERS: 14                       # Number of data loading threads
+
+DATASETS:
+  NAMES: ('RGBNT100')                   # Dataset name(s) for training
+  ROOT_DIR: '/data/zhouwx/Re_Id/IDEA_Pth/Data/'           # Root directory for datasets
+
+SOLVER:
+  BASE_LR: 0.00035                      # Base learning rate
+  WARMUP_ITERS: 10                      # Number of warmup iterations
+  MAX_EPOCHS: 50                        # Maximum number of training epochs
+  OPTIMIZER_NAME: 'Adam'                # Optimizer name
+  IMS_PER_BATCH: 128                    # Number of images per batch
+  EVAL_PERIOD: 1                        # Evaluation period (in epochs)
+
+TEST:
+  IMS_PER_BATCH: 128                    # Number of images per batch during testing
+  WEIGHT: ''                            # Path to the trained model weights
+  MISS: "nothing"                       # Modality missing pattern (options: 'nothing', etc.)
+
+
+OUTPUT_DIR: './IDEA_RGBNT100'           # Output directory for checkpoints and logs
+
+
