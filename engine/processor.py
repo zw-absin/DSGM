@@ -227,11 +227,11 @@ def do_inference(cfg,
         _, _ = compute_log(evaluator=evaluator, logger=logger, query=['T_RGB', 'T_NIR', 'T_TIR'],
                            gallery=['T_RGB', 'T_NIR', 'T_TIR'])
     else:
-        _, _ = compute_log(evaluator=evaluator, logger=logger,
+        mAP, cmc = compute_log(evaluator=evaluator, logger=logger,
                                query=['V_RGB', 'V_NIR', 'V_TIR', 'T_RGB', 'T_NIR', 'T_TIR'],
                                gallery=['V_RGB', 'V_NIR', 'V_TIR', 'T_RGB', 'T_NIR', 'T_TIR'])
-        mAP, cmc = compute_log(evaluator=evaluator, logger=logger, query=['V_RGB', 'V_NIR', 'V_TIR'],
-                            gallery=['V_RGB', 'V_NIR', 'V_TIR'])
+        # mAP, cmc = compute_log(evaluator=evaluator, logger=logger, query=['V_RGB', 'V_NIR', 'V_TIR'],
+        #                     gallery=['V_RGB', 'V_NIR', 'V_TIR'])
 
     return mAP, cmc
 
