@@ -23,12 +23,12 @@ DATALOADER:
 
 DATASETS:
   NAMES: ('RGBNT201')                   # Dataset name(s) for training
-  ROOT_DIR: '/data/zhouwx/Dataset/Re-Id/'             # Root directory for datasets  
+  ROOT_DIR: ''                          # Root directory for datasets  
 
 SOLVER:
   BASE_LR: 0.00035                      # Base learning rate
   WARMUP_ITERS: 10                      # Number of warmup iterations
-  MAX_EPOCHS: 50 #50   60                     # Maximum number of training epochs
+  MAX_EPOCHS: 50                        # Maximum number of training epochs
   OPTIMIZER_NAME: 'Adam'                # Optimizer name
   IMS_PER_BATCH: 64                     # Number of images per batch
   EVAL_PERIOD: 1                        # Evaluation period (in epochs)
