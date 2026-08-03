@@ -23,7 +23,7 @@ DATALOADER:
 
 DATASETS:
   NAMES: ('RGBNT100')                   # Dataset name(s) for training
-  ROOT_DIR: '/data/zhouwx/Re_Id/IDEA_Pth/Data/'           # Root directory for datasets
+  ROOT_DIR: ''                          # Root directory for datasets
 
 SOLVER:
   BASE_LR: 0.00035                      # Base learning rate
