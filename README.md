@@ -8,10 +8,14 @@ Authors: Weixiang Zhou, Xingguo Xu, Yuhao Wang, Cong Wang, Yang Yang, Zhixun Su,
 
 ## **Quick Start** 🚀
 
-### Datasets
+### Datasets w/o Mask
 - **RGBNT201**: [Google Drive](https://drive.google.com/drive/folders/1EscBadX-wMAT56_It5lXY-S3-b5nK1wH)  
 - **RGBNT100**: [Baidu Pan](https://pan.baidu.com/s/1xqqh7N4Lctm3RcUdskG0Ug) (Code: `rjin`)  
 - **MSVR310**: [Google Drive](https://drive.google.com/file/d/1IxI-fGiluPO_Ies6YjDHeTEuVYhFdYwD/view?usp=drive_link)
+
+### Datasets w/ Mask
+- **Three Datasets**: [Datasets](https://pan.baidu.com/s/1fZLqjZnBxFlMo-71TrbDBw)
+- **CODE**: rtns
 
 ### Pretrained Models
 - **CLIP**: [Baidu Pan](https://pan.baidu.com/s/1YPhaL0YgpI-TQ_pSzXHRKw) (Code: `52fu`)
