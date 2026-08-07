@@ -14,8 +14,7 @@ Authors: Weixiang Zhou, Xingguo Xu, Yuhao Wang, Cong Wang, Yang Yang, Zhixun Su,
 - **MSVR310**: [Google Drive](https://drive.google.com/file/d/1IxI-fGiluPO_Ies6YjDHeTEuVYhFdYwD/view?usp=drive_link)
 
 ### Datasets w/ Mask
-- **Three Datasets**: [Datasets](https://pan.baidu.com/s/1fZLqjZnBxFlMo-71TrbDBw)
-- **CODE**: rtns
+- **Three Datasets**: [Datasets](https://pan.baidu.com/s/1fZLqjZnBxFlMo-71TrbDBw) (Code: 'rtns')
 
 ### Pretrained Models
 - **CLIP**: [Baidu Pan](https://pan.baidu.com/s/1YPhaL0YgpI-TQ_pSzXHRKw) (Code: `52fu`)
